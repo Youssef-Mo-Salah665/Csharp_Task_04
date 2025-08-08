@@ -1,0 +1,15 @@
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\bin\Debug\net5.0\Task04.exe
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\bin\Debug\net5.0\Task04.deps.json
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\bin\Debug\net5.0\Task04.runtimeconfig.json
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\bin\Debug\net5.0\Task04.runtimeconfig.dev.json
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\bin\Debug\net5.0\Task04.dll
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\bin\Debug\net5.0\Task04.pdb
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\Task04.GeneratedMSBuildEditorConfig.editorconfig
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\Task04.AssemblyInfoInputs.cache
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\Task04.AssemblyInfo.cs
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\Task04.csproj.CoreCompileInputs.cache
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\Task04.dll
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\refint\Task04.dll
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\Task04.pdb
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\Task04.genruntimeconfig.cache
+F:\EYouth X DEPI\C#\Day04\Task04\Task04Solution\Task04\obj\Debug\net5.0\ref\Task04.dll
